@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+dist
+.git
+.gitignore
+README.md
+.env
+*.pyc
+__pycache__
+*.pyo
+*.pyd
+.Python
+env
+venv
+temp
+*.log
